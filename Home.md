@@ -8,3 +8,4 @@ Each build receives a unique git SHA tag and tags indicating the versions of key
 
 |Date|Image|Links|
 |-|-|-|
+|`2021-02-23T09:04:08Z`|`martinclaus/base-notebook:56f389a7a636`<br />`martinclaus/base-notebook:python-3.8.6`<br />`martinclaus/base-notebook:notebook-6.2.0`<br />`martinclaus/base-notebook:lab-3.0.7`<br />`martinclaus/base-notebook:hub-1.3.0`|[Git diff](https://github.com/martinclaus/base-notebook/commit/56f389a7a636c351ba5e01936ea589b18f8fe28a)<br />[Dockerfile](https://github.com/martinclaus/base-notebook/blob/56f389a7a636c351ba5e01936ea589b18f8fe28a/base-notebook/Dockerfile)<br />[Build manifest](./base-notebook-56f389a7a636)|
