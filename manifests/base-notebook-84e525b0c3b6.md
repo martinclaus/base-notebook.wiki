@@ -1,18 +1,10 @@
-* Build datetime: 2021-02-23T10:40:55Z
+* Build datetime: 2021-03-01T03:58:22Z
 * Docker image: martinclaus/base-notebook:84e525b0c3b6
-* Docker image size: 679MB
+* Docker image size: 681MB
 * Git commit SHA: [84e525b0c3b6c2f1407d454e622d1aff27f3df5f](https://github.com/martinclaus/base-notebook/commit/84e525b0c3b6c2f1407d454e622d1aff27f3df5f)
 * Git commit message:
 ```
-Make bleeding edge with monthly rebuilds (#3)
 
-* Bump Miniforge to 4.9..2-7
-
-* Removed version pinning for Jupyter components
-
-* scheduled monthly rebuilds
-
-* Pin binder image
 ```
 
 ## Python Packages
@@ -53,7 +45,7 @@ Python 3.8.8
 _libgcc_mutex             0.1                 conda_forge    conda-forge
 _openmp_mutex             4.5                       1_gnu    conda-forge
 alembic                   1.5.5              pyhd8ed1ab_0    conda-forge
-anyio                     2.1.0            py38h578d9bd_0    conda-forge
+anyio                     2.2.0            py38h578d9bd_0    conda-forge
 argon2-cffi               20.1.0           py38h497a2fe_2    conda-forge
 async_generator           1.10                       py_0    conda-forge
 attrs                     20.3.0             pyhd3deb0d_0    conda-forge
@@ -73,17 +65,17 @@ cffi                      1.14.5           py38ha65f79e_0    conda-forge
 chardet                   4.0.0            py38h578d9bd_1    conda-forge
 conda                     4.9.2            py38h578d9bd_0    conda-forge
 conda-package-handling    1.7.2            py38h8df0ef7_0    conda-forge
-configurable-http-proxy   1.3.0                         0    conda-forge
+configurable-http-proxy   4.2.3           node15_he6ea98c_0    conda-forge
 cryptography              3.4.4            py38h3e25421_0    conda-forge
 decorator                 4.4.2                      py_0    conda-forge
 defusedxml                0.6.0                      py_0    conda-forge
 entrypoints               0.3             pyhd8ed1ab_1003    conda-forge
 icu                       68.1                 h58526e2_0    conda-forge
 idna                      2.10               pyh9f0ad1d_0    conda-forge
-importlib-metadata        3.4.0            py38h578d9bd_0    conda-forge
-importlib_metadata        3.4.0                hd8ed1ab_0    conda-forge
+importlib-metadata        3.7.0            py38h578d9bd_0    conda-forge
+importlib_metadata        3.7.0                hd8ed1ab_0    conda-forge
 ipykernel                 5.5.0            py38h81c977d_1    conda-forge
-ipython                   7.20.0           py38h81c977d_2    conda-forge
+ipython                   7.21.0           py38h81c977d_0    conda-forge
 ipython_genutils          0.2.0                      py_1    conda-forge
 jedi                      0.18.0           py38h578d9bd_2    conda-forge
 jinja2                    2.11.3             pyh44b312d_0    conda-forge
@@ -94,8 +86,8 @@ jupyter_client            6.1.11             pyhd8ed1ab_1    conda-forge
 jupyter_core              4.7.1            py38h578d9bd_0    conda-forge
 jupyter_server            1.4.1            py38h578d9bd_0    conda-forge
 jupyter_telemetry         0.1.0              pyhd8ed1ab_1    conda-forge
-jupyterhub                1.3.0            py38h578d9bd_0    conda-forge
-jupyterhub-base           1.3.0            py38h578d9bd_0    conda-forge
+jupyterhub                1.3.0            py38h578d9bd_1    conda-forge
+jupyterhub-base           1.3.0            py38h578d9bd_1    conda-forge
 jupyterlab                3.0.9              pyhd8ed1ab_0    conda-forge
 jupyterlab_pygments       0.1.2              pyh9f0ad1d_0    conda-forge
 jupyterlab_server         2.3.0              pyhd8ed1ab_0    conda-forge
@@ -116,12 +108,12 @@ mako                      1.1.4              pyh44b312d_0    conda-forge
 markupsafe                1.1.1            py38h497a2fe_3    conda-forge
 mistune                   0.8.4           py38h497a2fe_1003    conda-forge
 nbclassic                 0.2.6              pyhd8ed1ab_0    conda-forge
-nbclient                  0.5.2              pyhd8ed1ab_0    conda-forge
+nbclient                  0.5.3              pyhd8ed1ab_0    conda-forge
 nbconvert                 6.0.7            py38h578d9bd_3    conda-forge
 nbformat                  5.1.2              pyhd8ed1ab_1    conda-forge
 ncurses                   6.2                  h58526e2_4    conda-forge
 nest-asyncio              1.4.3              pyhd8ed1ab_0    conda-forge
-nodejs                    15.8.0               h92b4a50_1    conda-forge
+nodejs                    15.10.0              h92b4a50_0    conda-forge
 notebook                  6.2.0            py38h578d9bd_0    conda-forge
 oauthlib                  3.0.1                      py_0    conda-forge
 openssl                   1.1.1j               h7f98852_0    conda-forge
@@ -168,7 +160,7 @@ testpath                  0.4.4                      py_0    conda-forge
 tini                      0.18.0            h14c3975_1001    conda-forge
 tk                        8.6.10               h21135ba_1    conda-forge
 tornado                   6.1              py38h497a2fe_1    conda-forge
-tqdm                      4.57.0             pyhd8ed1ab_0    conda-forge
+tqdm                      4.58.0             pyhd8ed1ab_0    conda-forge
 traitlets                 5.0.5                      py_0    conda-forge
 urllib3                   1.26.3             pyhd8ed1ab_0    conda-forge
 wcwidth                   0.2.5              pyh9f0ad1d_2    conda-forge
